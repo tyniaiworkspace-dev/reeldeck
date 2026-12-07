@@ -171,11 +171,6 @@
    "note": "auto-discovered"
   },
   {
-   "id": "x68mzou",
-   "name": "Umber Tower Narratives",
-   "note": "auto-discovered"
-  },
-  {
    "id": "x6p7i0q",
    "name": "Cotton Foundry Tales",
    "note": "auto-discovered"
@@ -298,6 +293,11 @@
   {
    "id": "x6pupxa",
    "name": "Ebony Manor Cinema",
+   "note": "auto-discovered"
+  },
+  {
+   "id": "x6t4816",
+   "name": "Bamboo Reach Stories",
    "note": "auto-discovered"
   }
  ]
